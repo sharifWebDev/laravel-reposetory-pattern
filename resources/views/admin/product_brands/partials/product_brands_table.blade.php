@@ -9,8 +9,8 @@
                 data-edit-url="{{ route('admin.product-brands.edit', ':id') }}"
                 data-delete-url="{{ url('api/v1/product-brands/destroy') }}/:id"
                 data-show-url="{{ route('admin.product-brands.show', ':id') }}"
-                data-fields='["name", "code", "supplier_id", "sequence", "image", "release date", "release time", "is_active"]'
-                data-headers='["Name", "Code", "Supplier", "Sequence", "Image", "Release Date", "Release Time", "Is Active"]'
+                data-fields='["name", "code", "supplier_id", "sequence", "image", "is_active"]'
+                data-headers='["Name", "Code", "Supplier", "Sequence", "Image", "Is Active"]'
                 data-filters=''
                 {{-- data-filters=']' --}}
                 data-export="true"
@@ -37,7 +37,7 @@
        // Custom status renderer for boolean status values
         setTimeout(() => {
             if (window.dtHelpers) {
-                dtHelpers.registerRenderer('ProductBrand', 'status', function(data, row) {
+                dtHelpers.registerRenderer('ProductBrand', 'is_active', function(data, row) {
                     if (data === true || data === 1 || data === '1') {
                         return '<span class="badge bg-success"><i class="fas fa-check me-1"></i>Active</span>';
                     } else if (data === false || data === 0 || data === '0') {
@@ -48,5 +48,3 @@
             }
         }, 1000);
     </script>
-    {{-- @include('components.datatables'); --}}
-    

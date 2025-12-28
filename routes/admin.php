@@ -7,7 +7,8 @@ use Laravel\Fortify\Http\Controllers\AuthenticatedSessionController;
 
 Route::middleware([
     'auth:sanctum',
-    config('jetstream.auth_session'), 'verified',
+    config('jetstream.auth_session'),
+    // 'verified',
 ])->group(function () {
     Route::get('/', [AdminController::class, 'dashboard']);
     Route::get('/artisan/optimize', [AdminController::class, 'optimize'])->name('artisan.optimize');

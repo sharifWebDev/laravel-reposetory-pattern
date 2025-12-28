@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\Api\V1\AuthController;
+use App\Http\Controllers\Api\V1\ProductBrandController;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
 
@@ -26,8 +27,8 @@ Route::prefix('auth')->group(function () {
     });
 });
 
-Route::middleware('auth:sanctum')
-    ->controller(\App\Http\Controllers\Api\V1\ProductBrandController::class)
+// Route::middleware('auth:sanctum', 'verified')
+Route::controller(ProductBrandController::class)
     ->prefix('product-brands')
     ->group(function () {
         Route::get('/', 'index');

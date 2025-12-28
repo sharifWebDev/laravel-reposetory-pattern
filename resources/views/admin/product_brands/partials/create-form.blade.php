@@ -49,9 +49,9 @@
 </div>
 <div class="mb-3 col-12 col-md-4 col-lg-3">
     <div class="form-group">
-        <label for="release date">Release Date</label>
-        <input type="date" name="release date" class="form-control @error('release date') is-invalid @enderror" value="{{ old('release date') }}" id="create_release date" required>
-        @error('release date')
+        <label for="release_date">Release Date</label>
+        <input type="date" name="release_date" class="form-control @error('release_date') is-invalid @enderror" value="{{ old('release_date') }}" id="create_release_date" required>
+        @error('release_date')
             <div class="invalid-feedback">{{ $message }}</div>
         @enderror
     </div>
@@ -59,8 +59,8 @@
 <div class="mb-3 col-12 col-md-4 col-lg-3">
     <div class="form-group">
         <label for="release time">Release Time</label>
-        <input type="time" name="release time" class="form-control @error('release time') is-invalid @enderror" value="{{ old('release time') }}" id="create_release time" required>
-        @error('release time')
+        <input type="time" name="release_time" class="form-control @error('release_time') is-invalid @enderror" value="{{ old('release_time') }}" id="create_release_time" required>
+        @error('release_time')
             <div class="invalid-feedback">{{ $message }}</div>
         @enderror
     </div>
@@ -68,9 +68,9 @@
 <div class="mb-3 col-12 col-md-4 col-lg-3">
     <div class="form-group">
         <label for="is_active">Is Active</label>
-        <input type="radio" name="is_active" id="create_is_active_yes" value="1" {{ old('is_active') == 1 ? "checked" : "" }} checked> 
+        <input type="radio" name="is_active" id="create_is_active_yes" value="1" {{ old('is_active') == 1 ? "checked" : "" }} checked>
                             <label for="create_is_active_yes">Is Active Yes</label>
-<input type="radio" name="is_active" id="create_is_active_no" value="0" {{ old('is_active') == 0 ? "checked" : "" }}> 
+<input type="radio" name="is_active" id="create_is_active_no" value="0" {{ old('is_active') == 0 ? "checked" : "" }}>
                             <label for="create_is_active_no">Is Active No</label>
         @error('is_active')
             <div class="invalid-feedback">{{ $message }}</div>

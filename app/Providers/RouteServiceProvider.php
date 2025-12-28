@@ -38,7 +38,6 @@ class RouteServiceProvider extends ServiceProvider
                 ->name('api.')
                 ->group(base_path('routes/api.php'));
 
-            // Console/command routes if any (optional)
             // Route::middleware('console')->group(base_path('routes/console.php'));
         });
     }
